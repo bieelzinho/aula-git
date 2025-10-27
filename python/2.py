@@ -1,0 +1,1 @@
+idade = int(input("a idade é 25"))
